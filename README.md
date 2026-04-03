@@ -11,7 +11,7 @@
 I’m a recent graduate of a **Pure Mathematics and Computer Science** program at Memorial University, with a background in electronics manufacturing. My focus is on blending rigorous mathematical foundations with practical programming skills to solve complex problems elegantly. 
 
 🔹 **Currently exploring:** 1D Separable Convolutional Neural Networks, SystemVerilog and FPGAs  
-🔹 **Aspirations:** To apply my skills in software-hardware co-design, build tools that matter, and contribute to open-source projects
+🔹 **Aspirations:** To get right down to the nuts and bolts of AI/ML, build tools that matter, and contribute to open-source projects
 
 ---
 
