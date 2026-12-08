@@ -1,50 +1,51 @@
 ![banner](./images/Lagotto_Banner_Jon_New.png)
 
-<!-- Header Section -->
-<div align="center" style="border-bottom: 2px solid #ccc; padding-bottom: 20px;">
+<div align="center">
   <h1>Welcome to My GitHub</h1>
-  <p style="font-size: 1.2rem;">Thoughtful Solutions | Elegant Code | Lifelong Learning</p>
-</div>
+  <p><strong>Thoughtful Solutions &nbsp;|&nbsp; Elegant Code &nbsp;|&nbsp; Lifelong Learning</strong></p>
 
-<!-- Introduction Section -->
-## About Me
-I’m a recent graduate of a **Pure Mathematics and Computer Science** program at Memorial University, with a background in electronics manufacturing. My focus is on blending rigorous mathematical foundations with practical programming skills to solve complex problems elegantly. 
-
-🔹 **Currently exploring:** 1D Separable Convolutional Neural Networks, SystemVerilog and FPGAs  
-🔹 **Aspirations:** To get right down to the nuts and bolts of AI/ML, build tools that matter, and contribute to open-source projects
-
----
-
-<!-- Highlight Section -->
-<div align="center" style="background-color: #f9f9f9; padding: 15px; border-radius: 10px; margin: 20px 0;">
-  <h2 style="margin: 0;">What Sets Me Apart</h2>
-  <p style="margin: 10px 0 0; font-size: 1rem;">
-    A unique perspective combining creativity, analytical thinking, and hands-on technical experience.
+  <p>
+    <a href="mailto:jon.kirkpatrick@pm.me">
+      <img src="https://img.shields.io/badge/Email-jon.kirkpatrick%40pm.me-6D4AFF?style=flat&logo=protonmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://www.linkedin.com/in/jonathan-kirkpatrick-62b428330">
+      <img src="https://img.shields.io/badge/LinkedIn-Jonathan_Kirkpatrick-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
   </p>
 </div>
 
 ---
 
+## About Me
+
+I’m a recent graduate of a **Pure Mathematics and Computer Science** program at Memorial University, with a background in electronics manufacturing. My focus is on blending rigorous mathematical foundations with practical programming skills to solve complex problems elegantly—bringing together creativity, analytical thinking, and hands-on hardware/software experience.
+
+* **Currently exploring:** 1D Separable Convolutional Neural Networks, SystemVerilog, and FPGAs
+* **Aspirations:** Getting down to the nuts and bolts of AI/ML, building tools that matter, and contributing to open-source projects
+
+---
+
 ## Recent Work
-Here are a few highlights of my recent explorations:
-1. **Build-a-Bot Stadium (Go Systems Platform):** Building a plugin-driven bot arena with TCP command orchestration, live dashboard/viewer tooling, SQLite-backed persistence, and Linux packaging workflows for reproducible deployment.
-2. **Software-Hardware Co-Design:** Implemented a 1D Separable CNN on a very light FPGA capable of tactile classification based on IMU and barometric sensor data.  This work is ongoing, and has expanded to explore integer only learning.
-3. **Applied Differential Geometry:** Developed a small utility to unroll torus knots into developable bands, swept wide enough to form a manifold and exported as a printable net along with a Blender mesh object to inspect in 3D.
+
+1. **Build-a-Bot Stadium (Go Systems Platform)**  
+   Building a plugin-driven bot arena with TCP command orchestration, live dashboard/viewer tooling, SQLite-backed persistence, and Linux packaging workflows for reproducible deployment.
+2. **Software-Hardware Co-Design (FPGA & TinyML)**  
+   Implemented a 1D Separable CNN on a lightweight FPGA for tactile classification using IMU and barometric sensor data. Currently expanding into integer-only learning.
+3. **Applied Differential Geometry**  
+   Developed a utility to unroll torus knots into developable bands, swept wide enough to form a manifold and exported as both a printable net and a Blender mesh object for 3D inspection.
 
 ---
 
 ## Technologies & Tools
-| **Category**          | **Tools**                                                                                          |
-|-----------------------|----------------------------------------------------------------------------------------------------|
-| Programming Languages | Python, C/C++, Java, JavaScript, SQL, SystemVerilog, ARMv4 Assembly, Go, LaTeX                     |
-| Development Tools     | Eclipse, IntelliJ IDEA, Visual Studio Code                                                         |
-| Areas of Interest     | Reinforcement Learning, Algorithm Design, Graph Theory, Machine Learning                           |
+
+| Category | Stack & Focus |
+| :--- | :--- |
+| **Languages** | `Python` `C/C++` `Go` `Java` `JavaScript` `SQL` `SystemVerilog` `ARMv4 Assembly` `LaTeX` |
+| **Development Tools** | `Visual Studio Code` `IntelliJ IDEA` `Eclipse` `Linux` `Git` |
+| **Areas of Interest** | `Reinforcement Learning` `Algorithm Design` `Graph Theory` `Machine Learning` `FPGA Design` |
 
 ---
 
-## Connect with Me
-| Platform             | Details                                             |
-|----------------------|-----------------------------------------------------|
-| **Email**            | jon.kirkpatrick@pm.me                              |
-
----
+<div align="center">
+  <sub>Always happy to chat about math, low-level systems, or ML—feel free to reach out via <a href="mailto:jon.kirkpatrick@pm.me">email</a> or <a href="https://www.linkedin.com/in/jonathan-kirkpatrick-62b428330">LinkedIn</a>.</sub>
+</div>
