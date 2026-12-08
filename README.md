@@ -1,16 +1,12 @@
 ![banner](./images/Lagotto_Banner_Jon_New.png)
 
 <div align="center">
-  <h1>Welcome to My GitHub</h1>
   <p><strong>Thoughtful Solutions &nbsp;|&nbsp; Elegant Code &nbsp;|&nbsp; Lifelong Learning</strong></p>
 
   <p>
-    <a href="mailto:jon.kirkpatrick@pm.me">
-      <img src="https://img.shields.io/badge/Email-jon.kirkpatrick%40pm.me-6D4AFF?style=flat&logo=protonmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://www.linkedin.com/in/jonathan-kirkpatrick-62b428330">
-      <img src="https://img.shields.io/badge/LinkedIn-Jonathan_Kirkpatrick-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
+    <a href="https://jonkirkpatrick.github.io"><img src="https://img.shields.io/badge/Portfolio-jonkirkpatrick.github.io-222222?style=flat&logo=github&logoColor=white" alt="Portfolio" /></a>
+    <a href="mailto:jon.kirkpatrick@pm.me"><img src="https://img.shields.io/badge/Email-jon.kirkpatrick%40pm.me-6D4AFF?style=flat&logo=protonmail&logoColor=white" alt="Email" /></a>
+    <a href="https://www.linkedin.com/in/jonathan-kirkpatrick-62b428330"><img src="https://img.shields.io/badge/LinkedIn-Jonathan_Kirkpatrick-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
 </div>
 
